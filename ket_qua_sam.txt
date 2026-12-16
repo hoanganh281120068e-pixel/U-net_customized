@@ -1,0 +1,13 @@
+Thiet bi: cuda
+Mo hinh: SAM vit_b (khong train, zero-shot)
+So anh test: 3662
+Anh bo qua (khong co vat the): 7
+Kich thuoc anh: goc (khong resize)
+Pixel vien (255): bo qua khi tinh metric
+So tham so (trieu): 93.74
+Thoi gian chay test (phut): 29.13
+Test IoU (prompt box): 0.9013
+Test Dice (prompt box): 0.9354
+Test IoU (prompt 1 diem): 0.6612
+Test Dice (prompt 1 diem): 0.7318
+Toc do du doan (ms/anh, gom encoder): 455.62
